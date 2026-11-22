@@ -24,7 +24,7 @@ $$g_c = \frac{\overline{\langle R_{g,\mathrm{topology}}^2 \rangle}}{\langle R_{g
 2. **Continuous Chain Model & Douglas-Freed (DF) Approximation:**  
    Within first-order perturbation theory in excluded-volume interactions ($d = 3$), the size ratio is evaluated using the Douglas-Freed approximation:
    
-   $$g_c = \frac{\overline{\langle R_{g,\mathrm{star},0}^2 \rangle}}{\langle R_{g,\mathrm{chain},0}^2 \rangle}$$
+   $$g_c = \frac{\overline{\langle R_{g,\mathrm{star},0}^2 \rangle}}{\langle R_{g,\mathrm{chain},0}^2 \rangle}$$, \, $$\frac{1 + \overline{\alpha(\{L_i\})_{\mathrm{star}}}}{1 + \overline{\alpha(\{L_i\})_{\mathrm{chain}}}}, \qquad \overline{\alpha(\{L_i\})} = \frac{3}{32}\overline{B(\{L_i\}, d=3)} - \frac{1}{4}$$
    
    accounting for one-, two-, and three-chain excluded-volume contributions across star arms.
 
