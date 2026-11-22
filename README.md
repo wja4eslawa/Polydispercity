@@ -26,7 +26,7 @@ $$g_c = \frac{\overline{\langle R_{g,\mathrm{topology}}^2 \rangle}}{\langle R_{g
    
    $$g_c = \frac{\langle R_{g,\text{star},0}^2 \rangle}{\langle R_{g,\text{chain},0}^2 \rangle} \frac{1 + \alpha_{\text{star}}}{1 + \alpha_{\text{chain}}}$$
 
-$$\alpha(L_i) = \frac{3}{32} B(L_i, d=3) - \frac{1}{4}$$
+   $$\alpha(L_i) = \frac{3}{32} B(L_i, d=3) - \frac{1}{4}$$
    
    accounting for one-, two-, and three-chain excluded-volume contributions across star arms.
 
