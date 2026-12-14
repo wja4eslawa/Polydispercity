@@ -97,10 +97,13 @@ Click **Run Averaging** to begin sampling, and **Stop** at any time to terminate
 If you use this software or the analytical results in your research, please cite:
 
 ```bibtex
-@article{Kalyuzhnyi2026Polydispersity,
-  title   = {Polydispersity manifestation on conformational properties of star polymers},
-  author  = {Kalyuzhnyi, O. and Haydukivska, K.},
-  institution = {Yukhnovskii Institute for Condensed Matter Physics of the National Academy of Sciences of Ukraine},
-  year    = {2026}
+@misc{kalyuzhnyi2026polydispersitymanifestationconformationalproperties,
+      title={Polydispersity manifestation on conformational properties of star polymers}, 
+      author={Ostap Kalyuzhnyi and Khristine Haydukivska},
+      year={2026},
+      eprint={2612.18402},
+      archivePrefix={arXiv},
+      primaryClass={cond-mat.soft},
+      url={https://arxiv.org/abs/2612.18402}, 
 }
 ```
